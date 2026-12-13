@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#262d3d"/>
+      <stop offset="1" stop-color="#13151b"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9d5cc"/>
+      <stop offset="0.18" stop-color="#f1eee8"/>
+    </linearGradient>
+    <linearGradient id="pageL" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#bdb8ae"/>
+      <stop offset="0.18" stop-color="#dcd8cf"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="40" width="944" height="944" rx="212" fill="url(#bg)"/>
+  <!-- right page: read first in a manga -->
+  <path d="M518 286 C 610 250 724 246 812 270 L 812 728 C 724 706 610 712 518 752 Z" fill="url(#pageR)"/>
+  <!-- left page -->
+  <path d="M506 286 C 414 250 300 246 212 270 L 212 728 C 300 706 414 712 506 752 Z" fill="url(#pageL)"/>
+  <!-- panels on the right page -->
+  <path d="M566 318 L 770 304 L 770 474 L 566 488 Z" fill="#2fa9b8"/>
+  <path d="M566 516 L 650 510 L 650 690 L 566 700 Z" fill="#3c4458"/>
+  <path d="M676 508 L 770 502 L 770 676 L 676 684 Z" fill="#3c4458"/>
+  <!-- text lines on the left page -->
+  <g stroke="#7d8291" stroke-width="22" stroke-linecap="round">
+    <path d="M440 330 L 440 650"/>
+    <path d="M384 324 L 384 600"/>
+    <path d="M328 322 L 328 640"/>
+    <path d="M272 324 L 272 560"/>
+  </g>
+</svg>
